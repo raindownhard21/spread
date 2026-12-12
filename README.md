@@ -2,6 +2,8 @@
 
 A daily trivia game where you guess a **range**, not a number. Five questions a day, every answer is a number (a year, a height, a count). Drag two brackets around where you think the answer is: the tighter your range, the bigger the payout, up to $100 per question. If the answer is outside your range you get $0 ("picked off"). Your daily score is your P&L out of $500.
 
+**Live:** https://raindownhard21.github.io/spread/ (GitHub Pages; every push to `main` redeploys it).
+
 ## Play it on your computer
 Open `index.html` in a browser, or run a tiny local server from this folder:
 

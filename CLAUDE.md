@@ -8,6 +8,10 @@ Daily trivia web game (working title "Spread"). Five number-answer questions a d
 - `js/puzzles.js` holds the content. `test/test.js` validates every puzzle.
 - `LAUNCH.md` is the domain/hosting/AdSense guide; `README.md` explains scoring and how to add puzzles.
 
+## Hosting
+- Live on GitHub Pages: https://raindownhard21.github.io/spread/ from `main` (repo github.com/raindownhard21/spread, public). Pushing `main` deploys to real players, so run the tests first.
+- This repo commits with the GitHub noreply email (repo-local git config). Don't put personal details in committed files: the repo is public.
+
 ## Commands
 - Tests: `export PATH=~/.local/node/bin:$PATH && node test/test.js` (run after any change to core.js or puzzles.js).
 - Local server: `python3 -m http.server 8417` in this folder. Check 390px and 1280px wide, light and dark, no sideways scroll.
