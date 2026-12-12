@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spread</title>
+<meta name="claude:search" content="Spread is a daily trivia game where every answer is a number. Players drag two brackets along a number line to set a range they think contains the answer; tighter ranges pay more and misses pay nothing. Five questions a day, a P&L score out of $500, streaks, stats and a shareable emoji result, in a cobalt and white trading-desk style.">
+<meta name="description" content="A free daily trivia game. Guess a range, not a number: the tighter your range, the more you win, and a miss pays nothing. Five new questions every day.">
+<meta property="og:title" content="Spread: daily trivia">
+<meta property="og:description" content="Guess a range, not a number. Tighter range, bigger payout. Five new questions every day.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#2340e6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232340e6'/%3E%3Cpath d='M22 16h-8v32h8M42 16h8v32h-8' fill='none' stroke='%23fff' stroke-width='6' stroke-linejoin='round'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%23ffcf33'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Sofia+Sans+Condensed:wght@600;800&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="in">
+    <a class="logo" href="./" aria-label="Spread, today's game">
+      <svg viewBox="0 0 44 32" aria-hidden="true"><path d="M11 3H4v26h7M33 3h7v26h-7" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round"/><circle cx="22" cy="16" r="5" fill="#ffcf33"/></svg>
+      <span>Spread</span>
+    </a>
+    <span class="meta" id="meta"></span>
+    <nav class="icons">
+      <button class="ib" id="b-help" type="button" aria-label="How to play" title="How to play">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9.2 9.4a2.9 2.9 0 1 1 4.1 2.6c-.9.4-1.3 1-1.3 2v.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="17.4" r="1.3" fill="currentColor"/></svg>
+      </button>
+      <button class="ib" id="b-archive" type="button" aria-label="Past games" title="Past games">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3.5 10h17M8 3v4M16 3v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <button class="ib" id="b-stats" type="button" aria-label="Your stats" title="Your stats">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V11M12 20V4M19 20v-6" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<div class="ad ad-top" id="ad-top" data-slot="top"></div>
+
+<div class="layout">
+  <aside class="ad rail" data-slot="railLeft"></aside>
+  <main id="app" aria-live="polite">
+    <section class="band"><div class="col"><p>Loading today's game…</p></div></section>
+  </main>
+  <aside class="ad rail" data-slot="railRight"></aside>
+</div>
+
+<footer class="foot">
+  <div class="col">
+    <a href="about.html">About</a>
+    <a href="privacy.html">Privacy</a>
+    <button type="button" class="linkish" id="f-help">How to play</button>
+    <span>New game every day at midnight, your time.</span>
+  </div>
+</footer>
+
+<dialog id="dlg" aria-labelledby="dlg-title">
+  <div class="dlg-in">
+    <button class="x" type="button" id="dlg-x" aria-label="Close">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+    </button>
+    <div id="dlg-body"></div>
+  </div>
+</dialog>
+<div class="toast" id="toast" role="status"></div>
+
+<noscript><p class="col">Spread needs JavaScript to run.</p></noscript>
+<script src="js/config.js"></script>
+<script src="js/core.js"></script>
+<script src="js/puzzles.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
